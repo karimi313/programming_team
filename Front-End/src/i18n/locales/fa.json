@@ -1,0 +1,110 @@
+{
+  "appName": "تیم برنامه‌نویسی",
+  "nav": {
+    "home": "خانه",
+    "members": "اعضا",
+    "projects": "پروژه‌ها",
+    "leaderboard": "رتبه‌بندی",
+    "chat": "چت",
+    "admin": "پنل ادمین",
+    "profile": "پروفایل",
+    "createProject": "ساخت پروژه",
+    "logout": "خروج",
+    "login": "ورود",
+    "register": "ثبت‌نام"
+  },
+  "home": {
+    "welcome": "به تیم برنامه‌نویسی خوش آمدید",
+    "subtitle": "ما یک تیم حرفه‌ای از برنامه‌نویسان هستیم که پروژه‌های متنوعی را با استفاده از مدرن‌ترین تکنولوژی‌ها توسعه می‌دهیم.",
+    "totalProjects": "تعداد پروژه‌ها",
+    "totalMembers": "تعداد اعضا",
+    "activeMembers": "اعضای فعال",
+    "averageRating": "میانگین امتیاز",
+    "latestProjects": "آخرین پروژه‌ها",
+    "seeProjects": "مشاهده پروژه‌ها",
+    "error": "خطا در بارگذاری اطلاعات"
+  },
+  "auth": {
+    "loginTitle": "ورود به حساب",
+    "registerTitle": "ثبت‌نام جدید",
+    "email": "ایمیل",
+    "password": "رمز عبور",
+    "name": "نام کامل",
+    "confirmPassword": "تکرار رمز عبور",
+    "submit": "ثبت",
+    "noAccount": "حساب ندارید؟",
+    "hasAccount": "قبلاً ثبت‌نام کرده‌اید؟",
+    "registerLink": "ثبت‌نام کنید",
+    "loginLink": "وارد شوید"
+  },
+  "chatbot": {
+    "title": "چت‌بات هوشمند",
+    "welcome": "سلام! 👋 به چت‌بات تیم برنامه‌نویسی خوش آمدید. چگونه می‌توانم کمک کنم؟",
+    "placeholder": "پیام خود را بنویسید...",
+    "typing": "در حال تایپ",
+    "error": "متأسفم، مشکلی پیش آمد. لطفاً دوباره تلاش کنید."
+  },
+  "common": {
+    "loading": "در حال بارگذاری...",
+    "noData": "داده‌ای وجود ندارد",
+    "save": "ذخیره",
+    "cancel": "انصراف",
+    "edit": "ویرایش",
+    "delete": "حذف",
+    "active": "فعال",
+    "inactive": "غیرفعال",
+    "name": "نام",
+    "email": "ایمیل",
+    "role": "نقش",
+    "status": "وضعیت",
+    "actions": "عملیات",
+    "author": "نویسنده",
+    "technologies": "تکنولوژی‌ها",
+    "createdAt": "تاریخ ایجاد",
+    "projects": "پروژه‌ها",
+    "rating": "امتیاز",
+    "experience": "سطح تجربه",
+    "skills": "مهارت‌ها",
+    "bio": "بیوگرافی",
+    "online": "آنلاین",
+    "home": "خانه",
+    "approve": "تایید",
+    "reject": "رد",
+    "saving": "در حال ذخیره...",
+    "create": "ایجاد",
+    "update": "به‌روزرسانی",
+    "reset": "بازنشانی"
+  },
+  "project": {
+    "title": "عنوان پروژه",
+    "description": "توضیحات",
+    "technologies": "تکنولوژی‌ها",
+    "githubLink": "لینک GitHub",
+    "demoLink": "لینک دمو",
+    "create": "ایجاد پروژه جدید",
+    "edit": "ویرایش پروژه",
+    "update": "به‌روزرسانی پروژه"
+  },
+  "leaderboard": {
+    "title": "رتبه‌بندی اعضا",
+    "subtitle": "بر اساس تعداد پروژه‌ها و کیفیت کار"
+  },
+  "admin": {
+    "panel": "پنل مدیریت",
+    "dashboard": "داشبورد",
+    "users": "کاربران",
+    "projects": "پروژه‌ها",
+    "totalUsers": "کل کاربران",
+    "totalProjects": "کل پروژه‌ها",
+    "pendingProjects": "پروژه‌های در انتظار",
+    "approvedProjects": "پروژه‌های تاییدشده",
+    "manageUsers": "مدیریت کاربران",
+    "manageProjects": "مدیریت پروژه‌ها",
+    "pendingProjectsDesc": "پروژه‌های در انتظار تایید",
+    "noPendingProjects": "هیچ پروژه‌ای در انتظار تایید نیست"
+  },
+  "footer": {
+    "rights": "تمامی حقوق محفوظ است",
+    "version": "نسخه ۱.۰.۰"
+  }
+}

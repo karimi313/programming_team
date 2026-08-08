@@ -1,0 +1,377 @@
+/* ============================================================ */
+/* ==================== حالت تاریک (Dark Mode) ==================== */
+/* ============================================================ */
+
+[data-theme="dark"] body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* ===== کارت‌ها ===== */
+[data-theme="dark"] .card,
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .bg-light {
+  background-color: var(--color-bg-card) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .card .text-muted,
+[data-theme="dark"] .card .text-secondary {
+  color: var(--color-text-muted) !important;
+}
+
+[data-theme="dark"] .card-header,
+[data-theme="dark"] .card-footer {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+  border-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .card-soft {
+  background: var(--color-bg-card);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .card-soft:hover {
+  border-color: var(--color-primary);
+}
+
+/* ===== فرم‌ها ===== */
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select,
+[data-theme="dark"] .input-group-text {
+  background-color: var(--color-bg-input) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .form-control:focus,
+[data-theme="dark"] .form-select:focus {
+  background-color: var(--color-bg-input) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-primary) !important;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+[data-theme="dark"] .form-control::placeholder {
+  color: var(--color-text-muted) !important;
+}
+
+[data-theme="dark"] .input-modern {
+  background: var(--color-bg-input);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+[data-theme="dark"] .input-modern:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+/* ===== نوار ناوبری ===== */
+[data-theme="dark"] .navbar-glass {
+  background: var(--color-bg-navbar) !important;
+  border-bottom: 1px solid var(--color-border) !important;
+}
+
+[data-theme="dark"] .navbar-glass .nav-link {
+  color: var(--color-text-secondary) !important;
+}
+
+[data-theme="dark"] .navbar-glass .nav-link:hover {
+  color: var(--color-primary-light) !important;
+  background: rgba(99, 102, 241, 0.12);
+}
+
+[data-theme="dark"] .navbar-glass .nav-link.active {
+  color: var(--color-primary-light) !important;
+  background: rgba(99, 102, 241, 0.15);
+}
+
+/* ===== جدول ===== */
+[data-theme="dark"] .table {
+  color: var(--color-text);
+}
+
+[data-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+[data-theme="dark"] .table-hover > tbody > tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .table thead th {
+  border-color: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .table td {
+  border-color: var(--color-border);
+}
+
+/* ===== لیست گروه ===== */
+[data-theme="dark"] .list-group-item {
+  background-color: var(--color-bg-card);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .list-group-item:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* ===== فوتر ===== */
+[data-theme="dark"] footer,
+[data-theme="dark"] .bg-light.footer {
+  background-color: var(--color-bg-footer) !important;
+  color: var(--color-text-secondary) !important;
+  border-top: 1px solid var(--color-border) !important;
+}
+
+[data-theme="dark"] footer a,
+[data-theme="dark"] .bg-light.footer a {
+  color: var(--color-text-secondary) !important;
+}
+
+[data-theme="dark"] footer a:hover,
+[data-theme="dark"] .bg-light.footer a:hover {
+  color: var(--color-primary-light) !important;
+}
+
+/* ===== سایدبار ادمین ===== */
+[data-theme="dark"] .bg-light.vh-100,
+[data-theme="dark"] .admin-sidebar {
+  background-color: var(--color-bg-sidebar) !important;
+  border-right-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .bg-light.vh-100 .nav-link,
+[data-theme="dark"] .admin-sidebar .nav-link {
+  color: var(--color-text-secondary) !important;
+}
+
+[data-theme="dark"] .bg-light.vh-100 .nav-link:hover,
+[data-theme="dark"] .admin-sidebar .nav-link:hover {
+  color: var(--color-primary-light) !important;
+  background: rgba(99, 102, 241, 0.12);
+}
+
+[data-theme="dark"] .bg-light.vh-100 .nav-link.active,
+[data-theme="dark"] .admin-sidebar .nav-link.active {
+  color: white !important;
+  background: var(--color-primary) !important;
+}
+
+/* ===== مودال و پاپ‌آپ ===== */
+[data-theme="dark"] .modal-content {
+  background-color: var(--color-bg-card) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .modal-header,
+[data-theme="dark"] .modal-footer {
+  border-color: var(--color-border) !important;
+}
+
+/* ===== دکمه‌ها در حالت تاریک ===== */
+[data-theme="dark"] .btn-outline-secondary {
+  color: var(--color-text-secondary);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .btn-outline-secondary:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+[data-theme="dark"] .btn-light {
+  background-color: var(--color-bg-card) !important;
+  color: var(--color-text) !important;
+  border-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .btn-light:hover {
+  background-color: var(--color-border) !important;
+}
+
+/* ===== تگ‌ها و نشان‌ها ===== */
+[data-theme="dark"] .badge.bg-light {
+  background-color: var(--color-bg-secondary) !important;
+  color: var(--color-text) !important;
+}
+
+[data-theme="dark"] .badge-tech {
+  background: rgba(99, 102, 241, 0.15);
+  border-color: rgba(99, 102, 241, 0.2);
+}
+
+[data-theme="dark"] .badge-tech:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+/* ===== چت‌بات در حالت تاریک ===== */
+[data-theme="dark"] .chatbot-widget {
+  background: var(--color-bg-card) !important;
+  border: 1px solid var(--color-border) !important;
+}
+
+[data-theme="dark"] .chatbot-widget .card-header {
+  background: var(--color-primary-gradient) !important;
+}
+
+[data-theme="dark"] .chatbot-widget .card-footer {
+  background: transparent !important;
+  border-top-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .chatbot-messages .bg-light {
+  background-color: var(--color-bg-input) !important;
+  color: var(--color-text) !important;
+}
+
+[data-theme="dark"] .chatbot-messages .bg-light .text-dark {
+  color: var(--color-text) !important;
+}
+
+/* ===== اسکرول‌بار ===== */
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--color-bg-secondary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: var(--color-primary-gradient);
+}
+
+/* ===== انتخاب متن ===== */
+[data-theme="dark"] ::selection {
+  background: var(--color-primary);
+  color: white;
+}
+
+/* ===== لینک‌ها ===== */
+[data-theme="dark"] a:not(.btn):not(.nav-link) {
+  color: var(--color-primary-light);
+}
+
+[data-theme="dark"] a:not(.btn):not(.nav-link):hover {
+  color: var(--color-primary);
+}
+
+/* ===== بریدکرامب (Breadcrumb) ===== */
+[data-theme="dark"] .breadcrumb {
+  color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .breadcrumb a {
+  color: var(--color-primary-light);
+}
+
+/* ===== آلرت‌ها ===== */
+[data-theme="dark"] .alert-secondary {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+/* ===== تیترها ===== */
+[data-theme="dark"] .text-muted {
+  color: var(--color-text-muted) !important;
+}
+
+[data-theme="dark"] .text-dark {
+  color: var(--color-text) !important;
+}
+
+[data-theme="dark"] .border {
+  border-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .border-bottom {
+  border-bottom-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .border-top {
+  border-top-color: var(--color-border) !important;
+}
+
+/* ============================================================ */
+/* ==================== استایل‌های صفحه‌بندی ==================== */
+/* ============================================================ */
+
+[data-theme="dark"] .pagination .page-link {
+  background-color: var(--color-bg-card);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .pagination .page-link:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+[data-theme="dark"] .pagination .page-item.active .page-link {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+/* ============================================================ */
+/* ==================== استایل‌های توست (Toast) ==================== */
+/* ============================================================ */
+
+[data-theme="dark"] .toast {
+  background-color: var(--color-bg-card);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .toast-header {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text);
+  border-bottom-color: var(--color-border);
+}
+/* ===== کارت‌های آمار در حالت تاریک ===== */
+[data-theme="dark"] .stat-card {
+  background: var(--color-bg-card);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .stat-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+[data-theme="dark"] .stat-card .stat-value {
+  color: var(--color-text);
+}
+
+[data-theme="dark"] .stat-card .stat-label {
+  color: var(--color-text-muted);
+}
+
+/* ===== فوتر در حالت تاریک ===== */
+[data-theme="dark"] footer {
+  background-color: var(--color-bg-footer) !important;
+  border-top-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] footer .text-muted {
+  color: var(--color-text-muted) !important;
+}
+
+[data-theme="dark"] footer a {
+  color: var(--color-text-secondary) !important;
+}
+
+[data-theme="dark"] footer a:hover {
+  color: var(--color-primary-light) !important;
+}
+
+[data-theme="dark"] footer .rounded-circle {
+  background-color: var(--color-bg-card) !important;
+  border-color: var(--color-border) !important;
+  color: var(--color-text-secondary) !important;
+}

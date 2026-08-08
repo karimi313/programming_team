@@ -1,0 +1,110 @@
+{
+  "appName": "Programming Team",
+  "nav": {
+    "home": "Home",
+    "members": "Members",
+    "projects": "Projects",
+    "leaderboard": "Leaderboard",
+    "chat": "Chat",
+    "admin": "Admin Panel",
+    "profile": "Profile",
+    "createProject": "Create Project",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register"
+  },
+  "home": {
+    "welcome": "Welcome to Programming Team",
+    "subtitle": "We are a professional team of developers building diverse projects using the latest technologies.",
+    "totalProjects": "Total Projects",
+    "totalMembers": "Total Members",
+    "activeMembers": "Active Members",
+    "averageRating": "Average Rating",
+    "latestProjects": "Latest Projects",
+    "seeProjects": "See Projects",
+    "error": "Error loading data"
+  },
+  "auth": {
+    "loginTitle": "Login to Your Account",
+    "registerTitle": "Create New Account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirmPassword": "Confirm Password",
+    "submit": "Submit",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already registered?",
+    "registerLink": "Register here",
+    "loginLink": "Login here"
+  },
+  "chatbot": {
+    "title": "AI ChatBot",
+    "welcome": "Hello! 👋 Welcome to the Programming Team ChatBot. How can I help you?",
+    "placeholder": "Type your message...",
+    "typing": "Typing",
+    "error": "Sorry, something went wrong. Please try again."
+  },
+  "common": {
+    "loading": "Loading...",
+    "noData": "No data available",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "active": "Active",
+    "inactive": "Inactive",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "status": "Status",
+    "actions": "Actions",
+    "author": "Author",
+    "technologies": "Technologies",
+    "createdAt": "Created At",
+    "projects": "Projects",
+    "rating": "Rating",
+    "experience": "Experience Level",
+    "skills": "Skills",
+    "bio": "Bio",
+    "online": "Online",
+    "home": "Home",
+    "approve": "Approve",
+    "reject": "Reject",
+    "saving": "Saving...",
+    "create": "Create",
+    "update": "Update",
+    "reset": "Reset"
+  },
+  "project": {
+    "title": "Project Title",
+    "description": "Description",
+    "technologies": "Technologies",
+    "githubLink": "GitHub Link",
+    "demoLink": "Demo Link",
+    "create": "Create New Project",
+    "edit": "Edit Project",
+    "update": "Update Project"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "subtitle": "Based on number of projects and quality of work"
+  },
+  "admin": {
+    "panel": "Admin Panel",
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "projects": "Projects",
+    "totalUsers": "Total Users",
+    "totalProjects": "Total Projects",
+    "pendingProjects": "Pending Projects",
+    "approvedProjects": "Approved Projects",
+    "manageUsers": "Manage Users",
+    "manageProjects": "Manage Projects",
+    "pendingProjectsDesc": "Projects pending approval",
+    "noPendingProjects": "No projects pending approval"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "version": "Version 1.0.0"
+  }
+}

@@ -1,0 +1,664 @@
+/* ============================================================ */
+/* ==================== ایمپورت فونت‌ها ==================== */
+/* ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import 'animate.css';
+
+/* ============================================================ */
+/* ==================== کلاس‌های کمکی ==================== */
+/* ============================================================ */
+
+/* --- کارت شیشه‌ای (Glassmorphism) --- */
+.glass-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-slow);
+  box-shadow: var(--shadow);
+}
+
+[data-theme="dark"] .glass-card {
+  background: rgba(30, 41, 59, 0.6);
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.glass-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--shadow-xl);
+}
+
+/* --- کارت با هاور نرم --- */
+.card-soft {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-slow);
+  overflow: hidden;
+}
+
+.card-soft:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary-light);
+}
+
+/* --- دکمه‌ها --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-2);
+  padding: 0.6rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  transition: all var(--transition-base);
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0);
+  transition: var(--transition-base);
+}
+
+.btn:hover::after {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-primary {
+  background: var(--color-primary-gradient);
+  color: white;
+  box-shadow: var(--shadow-primary);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: var(--shadow-primary-lg);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-outline-primary {
+  background: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.btn-outline-primary:hover {
+  background: var(--color-primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-primary);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+}
+
+.btn-ghost:hover {
+  background: var(--color-bg-secondary);
+  color: var(--color-text);
+}
+
+/* --- تگ‌های مهارت --- */
+.badge-tech {
+  display: inline-block;
+  background: rgba(99, 102, 241, 0.10);
+  color: var(--color-primary);
+  padding: 0.3rem 0.9rem;
+  border-radius: var(--radius-full);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-xs);
+  transition: all var(--transition-base);
+  border: 1px solid rgba(99, 102, 241, 0.12);
+}
+
+.badge-tech:hover {
+  background: var(--color-primary);
+  color: white;
+  transform: scale(1.05);
+  box-shadow: var(--shadow-primary);
+}
+
+/* --- ورودی‌ها --- */
+.input-modern {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  border: 2px solid var(--color-border);
+  background: var(--color-bg-input);
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+  transition: all var(--transition-base);
+}
+
+.input-modern:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.input-modern::placeholder {
+  color: var(--color-text-muted);
+}
+
+/* --- تیترها --- */
+.heading-gradient {
+  background: var(--color-primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+}
+
+/* ============================================================ */
+/* ==================== هدر قهرمانی (Hero) ==================== */
+/* ============================================================ */
+
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-primary-gradient);
+  color: white;
+  padding: 4rem 0 6rem;
+  border-radius: 0 0 40% 40% / 30px;
+  margin-bottom: 2rem;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: 
+    radial-gradient(ellipse at 20% 50%, rgba(255,255,255,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(255,255,255,0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(255,255,255,0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-section .floating-shapes {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-section .floating-shapes span {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  animation: float-shape 20s ease-in-out infinite;
+}
+
+.hero-section .floating-shapes span:nth-child(1) {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  right: -100px;
+  animation-delay: 0s;
+}
+
+.hero-section .floating-shapes span:nth-child(2) {
+  width: 200px;
+  height: 200px;
+  bottom: -50px;
+  left: -50px;
+  animation-delay: -5s;
+}
+
+.hero-section .floating-shapes span:nth-child(3) {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: -10s;
+}
+
+@keyframes float-shape {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(30px, -20px) scale(1.05); }
+  50% { transform: translate(-20px, 30px) scale(0.95); }
+  75% { transform: translate(20px, 20px) scale(1.02); }
+}
+
+/* ============================================================ */
+/* ==================== نوار ناوبری ==================== */
+/* ============================================================ */
+
+.navbar-glass {
+  background: var(--color-bg-navbar) !important;
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--color-border);
+  transition: all var(--transition-slow);
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar-glass .navbar-brand {
+  font-weight: var(--font-weight-extrabold);
+  font-size: var(--font-size-xl);
+  background: var(--color-primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.navbar-glass .nav-link {
+  color: var(--color-text-secondary) !important;
+  font-weight: var(--font-weight-medium);
+  transition: all var(--transition-base);
+  padding: 0.5rem 1rem !important;
+  border-radius: var(--radius);
+}
+
+.navbar-glass .nav-link:hover {
+  color: var(--color-primary) !important;
+  background: rgba(99, 102, 241, 0.08);
+}
+
+.navbar-glass .nav-link.active {
+  color: var(--color-primary) !important;
+  background: rgba(99, 102, 241, 0.10);
+}
+
+/* ============================================================ */
+/* ==================== چت‌بات ==================== */
+/* ============================================================ */
+
+.chatbot-toggle {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--color-primary-gradient);
+  border: none;
+  color: white;
+  font-size: 26px;
+  box-shadow: var(--shadow-primary-lg);
+  transition: all var(--transition-slow);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.chatbot-toggle:hover {
+  transform: scale(1.12) rotate(-12deg);
+  box-shadow: var(--shadow-2xl);
+}
+
+.chatbot-toggle:active {
+  transform: scale(0.92);
+}
+
+.chatbot-widget {
+  position: fixed;
+  bottom: 100px;
+  right: 24px;
+  width: 380px;
+  max-height: 540px;
+  border-radius: var(--radius-lg) !important;
+  border: none !important;
+  background: var(--color-bg-card);
+  box-shadow: var(--shadow-2xl);
+  z-index: 1000;
+  overflow: hidden;
+  transition: all var(--transition-slow);
+  animation: slideUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.chatbot-widget .card-header {
+  padding: 14px 18px;
+  background: var(--color-primary-gradient) !important;
+  border-bottom: none !important;
+}
+
+.chatbot-widget .card-header .btn-link {
+  color: white !important;
+  opacity: 0.7;
+  transition: var(--transition-base);
+}
+
+.chatbot-widget .card-header .btn-link:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* ============================================================ */
+/* ==================== انیمیشن‌های سفارشی ==================== */
+/* ============================================================ */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: var(--shadow-primary);
+  }
+  50% {
+    box-shadow: var(--shadow-primary-lg);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.animate-fade-down {
+  animation: fadeInDown 0.6s ease-out forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+/* ===== کارت‌های آمار ===== */
+.stat-card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  text-align: center;
+  transition: all var(--transition-slow);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  cursor: default;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary-light);
+}
+
+.stat-card .stat-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  font-size: 28px;
+  transition: all var(--transition-slow);
+}
+
+.stat-card:hover .stat-icon {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+.stat-card .stat-value {
+  font-size: 2rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: 0.25rem;
+}
+
+.stat-card .stat-label {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}
+
+/* ===== هایلایت رنگ‌های آماری ===== */
+.stat-primary .stat-icon {
+  background: rgba(99, 102, 241, 0.12);
+  color: #6366f1;
+}
+.stat-success .stat-icon {
+  background: rgba(16, 185, 129, 0.12);
+  color: #10b981;
+}
+.stat-warning .stat-icon {
+  background: rgba(245, 158, 11, 0.12);
+  color: #f59e0b;
+}
+.stat-info .stat-icon {
+  background: rgba(59, 130, 246, 0.12);
+  color: #3b82f6;
+}
+.stat-danger .stat-icon {
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+}
+.stat-secondary .stat-icon {
+  background: rgba(100, 116, 139, 0.12);
+  color: #64748b;
+}
+
+[data-theme="dark"] .stat-card {
+  background: var(--color-bg-card);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .stat-card:hover {
+  border-color: var(--color-primary);
+}
+
+[data-theme="dark"] .stat-primary .stat-icon {
+  background: rgba(99, 102, 241, 0.20);
+}
+[data-theme="dark"] .stat-success .stat-icon {
+  background: rgba(16, 185, 129, 0.20);
+}
+[data-theme="dark"] .stat-warning .stat-icon {
+  background: rgba(245, 158, 11, 0.20);
+}
+[data-theme="dark"] .stat-info .stat-icon {
+  background: rgba(59, 130, 246, 0.20);
+}
+
+/* ============================================================ */
+/* ==================== حالت RTL (جهت راست‌به‌چپ) ==================== */
+/* ============================================================ */
+
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .me-1 {
+  margin-right: 0 !important;
+  margin-left: 0.25rem !important;
+}
+
+[dir="rtl"] .me-2 {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+[dir="rtl"] .ms-1 {
+  margin-left: 0 !important;
+  margin-right: 0.25rem !important;
+}
+
+[dir="rtl"] .ms-2 {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .ms-auto {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+[dir="rtl"] .me-auto {
+  margin-right: 0 !important;
+  margin-left: auto !important;
+}
+
+[dir="rtl"] .text-start {
+  text-align: right !important;
+}
+
+[dir="rtl"] .text-end {
+  text-align: left !important;
+}
+
+[dir="rtl"] .dropdown-menu {
+  text-align: right !important;
+}
+
+[dir="rtl"] .form-check {
+  padding-left: 0 !important;
+  padding-right: 1.5rem !important;
+}
+
+[dir="rtl"] .form-check .form-check-input {
+  float: right !important;
+  margin-left: 0 !important;
+  margin-right: -1.5rem !important;
+}
+
+[dir="rtl"] .input-group:not(.has-validation) > :not(:last-child):not(.dropdown-toggle):not(.dropdown-menu),
+[dir="rtl"] .input-group:not(.has-validation) > .dropdown-toggle:nth-last-child(n+3) {
+  border-radius: 0 var(--radius) var(--radius) 0 !important;
+}
+
+[dir="rtl"] .input-group > :not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+  border-radius: var(--radius) 0 0 var(--radius) !important;
+}
+
+/* ============================================================ */
+/* ==================== واکنش‌گرایی (Responsive) ==================== */
+/* ============================================================ */
+
+/* ===== موبایل کوچک (<= 576px) ===== */
+@media (max-width: 576px) {
+  .hero-section {
+    border-radius: 0 0 20% 20% / 15px !important;
+    padding: 2.5rem 0 3.5rem !important;
+  }
+  
+  .hero-section h1 {
+    font-size: var(--font-size-2xl) !important;
+  }
+  
+  .chatbot-widget {
+    width: 92% !important;
+    right: 4% !important;
+    bottom: 80px !important;
+    max-height: 400px !important;
+  }
+  
+  .chatbot-toggle {
+    width: 52px;
+    height: 52px;
+    bottom: 16px;
+    right: 16px;
+    font-size: 20px;
+  }
+  
+  .glass-card {
+    backdrop-filter: none !important;
+  }
+}
+
+/* ===== تبلت (577px - 768px) ===== */
+@media (min-width: 577px) and (max-width: 768px) {
+  .hero-section {
+    border-radius: 0 0 25% 25% / 20px !important;
+    padding: 3rem 0 4.5rem !important;
+  }
+  
+  .hero-section h1 {
+    font-size: var(--font-size-3xl) !important;
+  }
+  
+  .chatbot-widget {
+    width: 85% !important;
+    right: 7.5% !important;
+    bottom: 85px !important;
+  }
+}
+
+/* ===== لپ‌تاپ (769px - 992px) ===== */
+@media (min-width: 769px) and (max-width: 992px) {
+  .hero-section h1 {
+    font-size: var(--font-size-4xl) !important;
+  }
+}
+
+/* ===== دسکتاپ بزرگ (> 1200px) ===== */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px !important;
+  }
+}
+
+/* ============================================================ */
+/* ==================== دسترسی‌پذیری (Accessibility) ==================== */
+/* ============================================================ */
+
+*:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  border: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

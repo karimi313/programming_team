@@ -1,0 +1,127 @@
+
+.chatbot-toggle {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border: none;
+  color: white;
+  font-size: 24px;
+  box-shadow: 0 8px 32px rgba(99, 102, 241, 0.4);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chatbot-toggle:hover {
+  transform: scale(1.1) rotate(-10deg);
+  box-shadow: 0 12px 40px rgba(99, 102, 241, 0.5);
+}
+
+.chatbot-widget {
+  position: fixed;
+  bottom: 100px;
+  right: 24px;
+  width: 380px;
+  max-height: 500px;
+  border-radius: 20px !important;
+  border: none !important;
+  background: var(--bg-card);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+[data-theme='dark'] .chatbot-widget {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color) !important;
+}
+
+.chatbot-widget .card-header {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border-bottom: none;
+}
+
+.chatbot-widget .card-header .btn-link {
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.chatbot-widget .card-header .btn-link:hover {
+  opacity: 1;
+}
+
+.chatbot-messages {
+  padding: 16px;
+  background: var(--bg-body);
+  scroll-behavior: smooth;
+}
+
+[data-theme='dark'] .chatbot-messages {
+  background: var(--bg-body);
+}
+
+.chatbot-messages .bg-light {
+  background-color: var(--bg-input) !important;
+}
+
+.chatbot-widget .card-footer {
+  padding: 8px 12px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--border-color);
+}
+
+.chatbot-widget .form-control {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.chatbot-widget .form-control:focus {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  border-color: #6366f1;
+}
+
+[data-theme='dark'] .chatbot-widget .form-control {
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .chatbot-widget {
+    width: 92%;
+    right: 4%;
+    bottom: 80px;
+    max-height: 450px;
+  }
+
+  .chatbot-toggle {
+    width: 54px;
+    height: 54px;
+    bottom: 16px;
+    right: 16px;
+    font-size: 20px;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 8px 32px rgba(99, 102, 241, 0.4);
+  }
+  50% {
+    box-shadow: 0 8px 48px rgba(99, 102, 241, 0.6);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
